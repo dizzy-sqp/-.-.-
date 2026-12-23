@@ -9,7 +9,7 @@ export const botConfig = {
   // - "idle"      = yellow moon
   // - "dnd"       = red do-not-disturb
   // - "invisible" = appears offline
-  presence: {
+  presence: {idle
     // Current online state shown on Discord.
     status: "online",
 
@@ -24,7 +24,7 @@ export const botConfig = {
     activities: [
       {
         name: "Custom Status", // required by Discord API, not shown in the client
-        state: "stalking",     // this is what people actually see
+        state: "ᕬ⑅ᕬ",     // this is what people actually see
         type: 4,               // Custom
       },
     ],
@@ -68,9 +68,9 @@ export const botConfig = {
 
     // Embed colors by application status.
     statusColors: {
-      pending: "#FFA500",
-      approved: "#00FF00",
-      denied: "#FF0000",
+      pending: "#fde6ff",
+      approved: "#e6ffe7",
+      denied: "#ffc7cd",
     },
 
     // How long users must wait before submitting another application (hours).
@@ -93,19 +93,19 @@ export const botConfig = {
   embeds: {
     colors: {
       // Main brand colors.
-      primary: "#336699",
-      secondary: "#2F3136",
+      primary: "#fde6ff",
+      secondary: "#d4c1cf",
 
       // Standard status colors for success/error/warning/info messages.
-      success: "#57F287",
-      error: "#ED4245",
-      warning: "#FEE75C",
-      info: "#3498DB",
+      success: "#fde6ff",
+      error: "#ffc7cd",
+      warning: "#635961",
+      info: "#ffffff",
 
       // Neutral utility colors.
       light: "#FFFFFF",
-      dark: "#202225",
-      gray: "#99AAB5",
+      dark: "#c7a5c2",
+      gray: "#d9c3d6",
 
       // Discord-style palette shortcuts.
       blurple: "#5865F2",
@@ -117,14 +117,14 @@ export const botConfig = {
 
       // Feature-specific colors.
       giveaway: {
-        active: "#57F287",
-        ended: "#ED4245",
+        active: "#fde6ff",
+        ended: "#d6bfd3",
       },
       ticket: {
-        open: "#57F287",
-        claimed: "#FAA61A",
-        closed: "#ED4245",
-        pending: "#99AAB5",
+        open: "#fde6ff",
+        claimed: "#fffbd6",
+        closed: "#ffc4c6",
+        pending: "#dedede",
       },
       economy: "#F1C40F",
       birthday: "#E91E63",
@@ -141,12 +141,12 @@ export const botConfig = {
     },
     footer: {
       // Default footer text used in bot embeds.
-      text: "Titan Bot",
+      text: "༏ིྀ 𑙕ྀི𓈒ੵ. ݂ .𓈒 ᩙ𑁬ཾ",
       // Footer icon URL (null = no icon).
-      icon: null,
+      icon: https://cdn.discordapp.com/attachments/1108030014198394880/1585398932702232606/1c0bbe5e18edd82d2adc9553f3f477ef.png?ex=6b2d8550&is=6b2c33d0&hm=169e091d9d04ef185914437c6d4d2e6f686d83f793db49885b32b4515059f3c4&,
     },
     // Default thumbnail URL for embeds (null = no thumbnail).
-    thumbnail: null,
+    thumbnail: https://cdn.discordapp.com/attachments/1108030014198394880/1585399371489476819/7e68ff94ec53365319427574c44dd7e8.png?ex=6b2d85b9&is=6b2c3439&hm=66c84f5fc66e8839be2e6b8ce4a3d4476a091b36d7a1529803aab03e60b21220&,
     author: {
       // Optional default embed author block.
       name: null,
@@ -161,29 +161,29 @@ export const botConfig = {
   economy: {
     currency: {
       // Currency display name.
-      name: "coins",
+      name: "cig",
       // Plural display name.
-      namePlural: "coins",
+      namePlural: "cigs",
       // Currency symbol shown in balances.
       symbol: "$",
     },
 
     // Starting balance for new users.
-    startingBalance: 0,
+    startingBalance: 50,
 
     // Maximum bank amount before upgrades (if upgrades are used).
-    baseBankCapacity: 100000,
+    baseBankCapacity: 10000000,
 
     // Daily reward amount.
-    dailyAmount: 100,
+    dailyAmount: 500,
 
     // Work command random payout range.
     workMin: 10,
-    workMax: 100,
+    workMax: 10000,
 
     // Beg command random payout range.
-    begMin: 5,
-    begMax: 50,
+    begMin: 666,
+    begMax: 1000,
 
     // Command cooldowns (milliseconds).
     cooldowns: {
@@ -194,11 +194,11 @@ export const botConfig = {
     },
 
     // Chance to succeed when robbing (0.4 = 40%).
-    robSuccessRate: 0.4,
+    robSuccessRate: 0.6,
 
     // Jail time after failed rob (milliseconds).
     // 3600000 = 1 hour.
-    robFailJailTime: 3600000,
+    robFailJailTime: 600000,
   },
 
   // =========================
@@ -222,28 +222,28 @@ export const botConfig = {
     // Priority options users/staff can assign.
     priorities: {
       none: {
-        emoji: "⚪",
-        color: "#95A5A6",
+        emoji: "💤",
+        color: "#ffffff",
         label: "None",
       },
       low: {
-        emoji: "🟢",
-        color: "#2ECC71",
+        emoji: "🐇",
+        color: "#fff0fe",
         label: "Low",
       },
       medium: {
-        emoji: "🟡",
-        color: "#F1C40F",
+        emoji: "🩷",
+        color: "#ffd4fc",
         label: "Medium",
       },
       high: {
-        emoji: "🔴",
-        color: "#E74C3C",
+        emoji: "❓",
+        color: "#e6b1e2",
         label: "High",
       },
       urgent: {
-        emoji: "🚨",
-        color: "#E91E63",
+        emoji: "⁉️",
+        color: "#c480bf",
         label: "Urgent",
       },
     },
@@ -255,7 +255,7 @@ export const botConfig = {
     archiveCategory: null,
 
     // Channel ID where ticket logs are sent.
-    logChannel: null,
+    logChannel: 1585401384885420032,
   },
 
   // =========================

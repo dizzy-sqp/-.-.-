@@ -143,10 +143,10 @@ export const botConfig = {
       // Default footer text used in bot embeds.
       text: "༏ིྀ 𑙕ྀི𓈒ੵ. ݂ .𓈒 ᩙ𑁬ཾ",
       // Footer icon URL (null = no icon).
-      icon: https://cdn.discordapp.com/attachments/1108030014198394880/1585398932702232606/1c0bbe5e18edd82d2adc9553f3f477ef.png?ex=6b2d8550&is=6b2c33d0&hm=169e091d9d04ef185914437c6d4d2e6f686d83f793db49885b32b4515059f3c4&,
+      icon: null,
     },
     // Default thumbnail URL for embeds (null = no thumbnail).
-    thumbnail: https://cdn.discordapp.com/attachments/1108030014198394880/1585399371489476819/7e68ff94ec53365319427574c44dd7e8.png?ex=6b2d85b9&is=6b2c3439&hm=66c84f5fc66e8839be2e6b8ce4a3d4476a091b36d7a1529803aab03e60b21220&,
+    thumbnail: null,
     author: {
       // Optional default embed author block.
       name: null,

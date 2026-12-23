@@ -143,10 +143,10 @@ export const botConfig = {
       // Default footer text used in bot embeds.
       text: "༏ིྀ 𑙕ྀི𓈒ੵ. ݂ .𓈒 ᩙ𑁬ཾ",
       // Footer icon URL (null = no icon).
-      icon: null,
+      icon: 1585398932761223334,
     },
     // Default thumbnail URL for embeds (null = no thumbnail).
-    thumbnail: 1585406019125649569,
+    thumbnail: 1585399371791474861,
     author: {
       // Optional default embed author block.
       name: null,
